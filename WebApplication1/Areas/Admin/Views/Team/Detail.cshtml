@@ -1,0 +1,17 @@
+﻿@model Team
+@{
+    ViewData["Title"] = "Detail";
+}
+
+<div class="container d-flex justify-content-center">
+    <div class="card" style="width: 18rem;">
+        <img src="~/assets/img/person/@Model.Image" width="100px" height="100px" class="card-img-top" alt="...">
+        <div class="card-body">
+            <h4>@Model.Name</h4>
+            <h5 class="card-title">@Model.Job</h5>
+            <p class="card-text">@Model.Description</p>
+            <a asp-action="Index" class="btn btn-primary">Go Back</a>
+        </div>
+    </div>
+</div>
+

@@ -1,0 +1,29 @@
+﻿@model Team
+
+<div class="container">
+    <form method="post" asp-action="Create">
+        <div class="mb-3">
+            <label for="exampleInputEmail1" class="form-label">Image</label>
+            <input asp-for="Image" type="Text" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+            <span asp-validation-for="Image" class="label label-important"></span> 
+        </div>
+            <div class="mb-3">
+                <label for="exampleInputEmail1" class="form-label">Job</label>
+                <input asp-for="Job" type="Text" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+                    <span asp-validation-for="Job" class="label label-important"></span>
+                </div>
+                <div class="mb-3">
+                    <label for="exampleInputEmail1" class="form-label">Name</label>
+                    <input asp-for="Name" type="Text" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+                        <span asp-validation-for="Name" class="label label-important"></span>
+                    </div>
+                    <div class="mb-3">
+                        <label for="exampleInputEmail1" class="form-label">Description</label>
+                        <input asp-for="Description" type="Text" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+                            <span asp-validation-for="Description" class="label label-important"></span>
+                        </div>
+        <button type="submit" class="btn btn-primary">Submit</button>
+        <a asp-action="Index" class="btn btn-info">Cancel</a>
+    </form>
+</div>
+
